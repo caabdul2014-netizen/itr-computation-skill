@@ -1,7 +1,7 @@
 # itr-computation
 
-A [Claude Code / Claude Cowork](https://claude.com/claude-code) skill that turns a filed Indian
-Income Tax Return (ITR-4 SUGAM, presumptive income under 44AD/44ADA/44AE) into a client-ready
+This skill turns a filed Indian
+Income Tax Return (ITR-1/2/4 or SUGAM, or with presumptive income under 44AD/44ADA/44AE) into a client-ready
 **Computation of Income & Tax Liability** Excel workbook — pulling the numbers straight from
 either the e-filing portal's own JSON export (preferred) or the wrapped PDF the portal issues.
 
